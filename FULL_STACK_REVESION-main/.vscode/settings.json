@@ -1,0 +1,14 @@
+{
+  "java.debug.settings.onBuildFailureProceed": false,
+  "java.import.maven.enabled": true,
+  "java.configuration.updateBuildConfiguration": "automatic",
+  "java.compile.nullAnalysis.mode": "automatic",
+  "java.jdt.ls.java.home": "C:\\Program Files\\Java\\jdk-27.0.1.0.3",
+  "java.configuration.runtimes": [
+    {
+      "name": "JavaSE-27",
+      "path": "C:\\Program Files\\Java\\jdk-27.0.1.0.3",
+      "default": true
+    }
+  ]
+}
