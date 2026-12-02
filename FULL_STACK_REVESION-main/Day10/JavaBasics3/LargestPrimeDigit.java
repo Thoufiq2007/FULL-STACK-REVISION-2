@@ -1,0 +1,16 @@
+import java.util.Scanner;
+
+public class LargestPrimeDigit {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter an integer: ");
+        long n = Math.abs(sc.nextLong());
+        int largest = -1;
+        while (n > 0) {
+            int d = (int)(n % 10);
+            if (d == 2 || d == 3 || d == 5 || d == 7) largest = Math.max(largest, d);
+            n /= 10;
+        }
+        System.out.println(largest == -1 ? "No prime digit found" : "Largest prime digit: " + largest);
+    }
+}
