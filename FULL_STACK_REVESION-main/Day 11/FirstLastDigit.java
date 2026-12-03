@@ -1,0 +1,18 @@
+public class FirstLastDigit {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int n = sc.nextInt();
+        n = Math.abs(n);
+
+        int last = n % 10;
+        int first = n;
+
+        while (first >= 10) {
+            first = first / 10;
+        }
+
+        System.out.println("First Digit: " + first);
+        System.out.println("Last Digit: " + last);
+    }
+}
