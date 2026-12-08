@@ -1,7 +1,7 @@
 
 import java.util.Scanner;
 
-public class EvenOdd {
+public class EvenOddCount {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
